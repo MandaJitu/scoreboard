@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("img/background.jpg");
+    background-size: cover;
+    min-width: 665px;
+    width: 100vw;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@font-face {
+    font-family: 'CursedTimer';
+    src: url('fonts/CursedTimerUlil-Aznm.ttf') format('truetype');
+}
+
+.header {
+    width: 800px;
+    height: 70px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 20px;
+    color: red;
+    background-color: #1B244A;
+    margin-bottom: 60px;
+}
+
+.container {
+    width: 450px;
+    height: 300px;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.home {
+    width: 170px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.guest {
+    width: 170px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#home-score {
+    font-family: 'CursedTimer', monospace;
+    font-size: 90px;
+    width: 155px;
+    height: 120px;
+    border-radius: 20px;
+    color: #ff4f6d;
+    background: black;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#guest-score {
+    font-family: 'CursedTimer', monospace;
+    font-size: 90px;
+    width: 155px;
+    height: 120px;
+    border-radius: 20px;
+    color: #ff4f6d;
+    background: black;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.scoreboard{
+    display: flex;
+    flex-direction: column;
+    width: 575px;
+    height: 385px;
+    background-color: #1B244A;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#home-team {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 20px;
+    color: white;
+}
+
+#guest-team {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 20px;
+    color: white;
+}
+
+.buttons {
+    width: 155px;
+    height: 45px;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    background-color: #1B244A;
+}
+
+#number {
+    font-size: 20px;
+    width: 45px;
+    height: 45px;
+    font-family: 'CursedTimer', monospace;
+    color: #9AABD8;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    background-color: #1B244A;
+    border: 3px solid #9AABD8;
+}
+
+.reset-section {
+    width: 87px;
+    height: 42px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#reset-button{
+    width: 87px;
+    height: 42px;
+    font-size: 20px;
+    color: black;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    background: white;
+    font-weight: bold;
+    font-family: Jersey 25;
+}
